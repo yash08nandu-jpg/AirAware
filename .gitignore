@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+.env
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+data/*
+!data/.gitkeep
+!data/README.md
+exports/
